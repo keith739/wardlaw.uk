@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wardlaw · Intelligent video, built in Scotland</title>
+<meta name="description" content="Wardlaw is a managed video security service for homes and businesses, designed and built in Scotland. Insight without identity: footage stays on your premises.">
+<meta name="theme-color" content="#1f2a2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a2e'/%3E%3Cpath d='M8 48 L26 24 L34 34 L40 26 L56 48 Z' fill='%238fa69a'/%3E%3Ccircle cx='26' cy='17' r='4' fill='%23e3b35c'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f5f3ee;
+    --surface: #ffffff;
+    --ink: #1f2a2e;
+    --muted: #5b6a6e;
+    --line: #e2ded4;
+    --hill: #8fa69a;
+    --beacon: #c9902f;
+    --accent: #2f4a43;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141b1d;
+      --surface: #1c2528;
+      --ink: #eef0ea;
+      --muted: #a3b0ac;
+      --line: #2c373a;
+      --hill: #6f877b;
+      --beacon: #e3b35c;
+      --accent: #b9d2c6;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding-block: 28px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+  .brand svg { width: 40px; height: 40px; flex: none; }
+  .wordmark { font-family: Georgia, "Times New Roman", serif; font-size: 22px; letter-spacing: 0.22em; font-weight: 600; }
+
+  .hero { padding-block: 56px 72px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin: 0 0 20px; letter-spacing: -0.01em; }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
+  .status { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 15px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--beacon); box-shadow: 0 0 0 4px color-mix(in srgb, var(--beacon) 22%, transparent); }
+  .scene { width: 100%; height: auto; display: block; }
+
+  .meaning { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-block: 28px; margin: 0; color: var(--muted); font-size: 16px; }
+  .meaning strong { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 18px; }
+
+  .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-block: 64px; }
+  .point { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+  .point h2 { font-size: 18px; margin: 0 0 8px; }
+  .point p { margin: 0; color: var(--muted); font-size: 16px; }
+  .icon { width: 28px; height: 28px; margin-bottom: 14px; color: var(--accent); }
+
+  .contact { padding-block: 0 72px; }
+  .contact h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 28px; margin: 0 0 8px; }
+  .contact p { color: var(--muted); margin: 0 0 16px; }
+  .contact a { color: var(--ink); font-weight: 600; text-decoration-color: var(--beacon); text-underline-offset: 4px; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size: 14px; color: var(--muted); }
+  footer p { margin: 0 0 6px; }
+
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; padding-block: 32px 48px; gap: 32px; }
+    .points { grid-template-columns: 1fr; padding-block: 48px; }
+  }
+</style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Wardlaw home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="var(--ink)"/>
+        <path d="M8 48 L26 24 L34 34 L40 26 L56 48 Z" fill="var(--hill)"/>
+        <circle cx="26" cy="17" r="4" fill="var(--beacon)"/>
+      </svg>
+      <span class="wordmark">WARDLAW</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">Video security · Designed and built in Scotland</p>
+        <h1>Intelligent video that watches the place, not the people.</h1>
+        <p class="lede">Wardlaw is a managed video security service for homes and businesses. Your cameras record on your own premises, tell you what is happening, and alert you when it matters.</p>
+        <span class="status"><span class="dot"></span>Launching in 2027</span>
+      </div>
+      <svg class="scene" viewBox="0 0 420 300" role="img" aria-label="A hill with a lookout beacon at its summit">
+        <path d="M0 300 L0 230 C60 210 90 160 150 120 C175 104 190 96 205 92 C230 98 260 130 300 160 C340 190 380 215 420 225 L420 300 Z" fill="var(--hill)" opacity="0.55"/>
+        <path d="M0 300 L0 262 C70 250 120 236 180 240 C250 245 320 262 420 254 L420 300 Z" fill="var(--hill)"/>
+        <g fill="none" stroke="var(--beacon)" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+          <path d="M180 64 A32 32 0 0 1 230 64"/>
+          <path d="M166 50 A52 52 0 0 1 244 50"/>
+          <path d="M152 36 A72 72 0 0 1 258 36"/>
+        </g>
+        <circle cx="205" cy="84" r="7" fill="var(--beacon)"/>
+      </svg>
+    </section>
+
+    <div class="wrap">
+      <p class="meaning"><strong>Wardlaw</strong> &nbsp;/ˈwɔːrd.lɔː/&nbsp; Scots: a <em>watch hill</em>, the high ground where lookouts kept guard.</p>
+    </div>
+
+    <section class="wrap points" aria-label="What makes Wardlaw different">
+      <div class="point">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+        <h2>Your footage stays with you</h2>
+        <p>Recording happens on a small appliance at your site. Video only leaves when you choose to watch it, and our management platform is hosted in the UK.</p>
+      </div>
+      <div class="point">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+        <h2>Insight without identity</h2>
+        <p>Counts, queues, gates left open, a vehicle in the yard. Wardlaw reports what is happening at your premises, never who someone is. No face recognition.</p>
+      </div>
+      <div class="point">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h2>Installed and looked after</h2>
+        <p>We design, install and support every system, from a single home to businesses with several sites, all managed from one app.</p>
+      </div>
+    </section>
+
+    <section class="wrap contact">
+      <h2>Get in touch</h2>
+      <p>Interested in Wardlaw for your home or business, or in joining our pilot programme?</p>
+      <a href="mailto:hello@wardlaw.uk">hello@wardlaw.uk</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Wardlaw is a trading name of K. Fisher Associates Ltd, registered in Scotland, company number <span>SC892085</span>.</p>
+    <p>Registered office: <span>5 The Old Sawmill, Rothiemurchus, Aviemore, PH22 1AE</span>.</p>
+    <p>This site uses no cookies and no tracking. © 2026 K. Fisher Associates Ltd.</p>
+  </footer>
+</body>
+</html>
